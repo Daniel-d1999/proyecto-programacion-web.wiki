@@ -1,4 +1,11 @@
 
-mi proyecto consta de una interfaz gráfica que es el index que primero el usuario se tendra que registrar para poder logearse
-y guardar en el mysql  y poder así estableseremos una conexion luego podra registrar a los clientes tendra opciones de aumentar eliminar modificar
-y mostrar en linea paralela 
+mi proyecto
+-consta de una interfaz que es el index.html en la cual el usuario primero tendrá que registrarse caso contrario no podrá ingresar debe hacer una coneccion con el mysql
+- luego de registrase y loguearse podrá acceder y podrá registar a todo los clientes del hotel podrá modificar eliminar y mostrar paralelamente 
+al final de todo ello podrá cerra cesión}
+
+se estará implementado de acuerdo al avance
+--base de datos consta de tres tablas
+usuario
+clientes
+extra
