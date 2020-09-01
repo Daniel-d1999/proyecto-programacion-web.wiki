@@ -1,1 +1,1 @@
-esta pagina sera hotel 
+esta sera para almacenar a los clientes
